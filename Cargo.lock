@@ -2425,6 +2425,7 @@ dependencies = [
  "png 0.17.16",
  "pollster",
  "resvg",
+ "roxmltree",
  "rqrr",
  "rustix 1.1.5",
  "serde",
@@ -2435,6 +2436,7 @@ dependencies = [
  "tar",
  "toml 0.8.23",
  "tract-onnx",
+ "ttf-parser",
  "wayland-backend",
  "wayland-client",
  "wayland-protocols",
@@ -2528,7 +2530,10 @@ dependencies = [
  "chebrium",
  "image",
  "libc",
+ "memrium-de",
+ "serde",
  "smithay-client-toolkit",
+ "toml 0.8.23",
 ]
 
 [[package]]
