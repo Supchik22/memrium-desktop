@@ -3416,6 +3416,7 @@ name = "memrium-endorphin"
 version = "0.1.0"
 dependencies = [
  "chebrium",
+ "image",
  "libc",
  "libloading 0.8.9",
  "music-core",
