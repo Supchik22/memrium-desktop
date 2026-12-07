@@ -16,9 +16,6 @@
 [submodule "memrium-view"]
 	path = memrium-view
 	url = https://github.com/Supchik22/memrium-view
-[submodule "memrium-player"]
-	path = memrium-player
-	url = https://github.com/Supchik22/memrium-player
 [submodule "memrium-term"]
 	path = memrium-term
 	url = https://github.com/Supchik22/memrium-term
@@ -43,3 +40,45 @@
 [submodule "chebrium-qtstyle"]
 	path = chebrium-qtstyle
 	url = https://github.com/Supchik22/chebrium-qtstyle
+[submodule "memrium-endorphin"]
+	path = memrium-endorphin
+	url = https://github.com/Supchik22/memrium-endorphin
+[submodule "memrium-blink"]
+	path = memrium-blink
+	url = https://github.com/Supchik22/memrium-blink
+[submodule "memrium-chess"]
+	path = memrium-chess
+	url = https://github.com/Supchik22/memrium-chess
+[submodule "memrium-legramium"]
+	path = memrium-legramium
+	url = https://github.com/Supchik22/memrium-legramium
+[submodule "memrium-lightsout"]
+	path = memrium-lightsout
+	url = https://github.com/Supchik22/memrium-lightsout
+[submodule "memrium-maps"]
+	path = memrium-maps
+	url = https://github.com/Supchik22/memrium-maps
+[submodule "memrium-notes"]
+	path = memrium-notes
+	url = https://github.com/Supchik22/memrium-notes
+[submodule "memrium-packages"]
+	path = memrium-packages
+	url = https://github.com/Supchik22/memrium-packages
+[submodule "memrium-phone"]
+	path = memrium-phone
+	url = https://github.com/Supchik22/memrium-phone
+[submodule "memrium-tictactoe"]
+	path = memrium-tictactoe
+	url = https://github.com/Supchik22/memrium-tictactoe
+[submodule "memrium-web"]
+	path = memrium-web
+	url = https://github.com/Supchik22/memrium-web
+[submodule "memrium-link"]
+	path = memrium-link
+	url = https://github.com/Supchik22/memrium-link
+[submodule "memrium-music"]
+	path = memrium-music
+	url = https://github.com/Supchik22/memrium-music
+[submodule "memrium-widgets"]
+	path = memrium-widgets
+	url = https://github.com/Supchik22/memrium-widgets

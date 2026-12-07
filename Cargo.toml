@@ -1,15 +1,20 @@
 # The whole desktop as one Cargo workspace: one dependency graph, one build. Every member also builds on its own from its
 # own repository (its Chebrium / Memrium dependencies then come from GitHub); the patches below point them at this checkout.
+# The programs that came later (Blink, Web, Link ...) are members, so `cargo build -p memrium-blink` works here, but not yet
+# default members: the Nix package builds the defaults and has not been tried with them.
 [workspace]
 resolver = "2"
 members = [
     "chebrium", "memrium", "memrium-secrets",
-    "memrium-calc", "memrium-files", "memrium-view", "memrium-player", "memrium-term", "memrium-paint",
+    "memrium-calc", "memrium-files", "memrium-view", "memrium-endorphin", "memrium-term", "memrium-paint",
     "memrium-snake", "memrium-monitor", "memrium-archive", "memrium-icons", "memrium-convert",
+    "memrium-blink", "memrium-chess", "memrium-legramium", "memrium-lightsout", "memrium-maps", "memrium-notes",
+    "memrium-packages", "memrium-phone", "memrium-tictactoe", "memrium-web", "memrium-web/core",
+    "memrium-link/core", "memrium-link/daemon", "memrium-music/core", "memrium-music/recorder", "memrium-widgets",
 ]
 default-members = [
     "memrium", "memrium-secrets",
-    "memrium-calc", "memrium-files", "memrium-view", "memrium-player", "memrium-term", "memrium-paint",
+    "memrium-calc", "memrium-files", "memrium-view", "memrium-endorphin", "memrium-term", "memrium-paint",
     "memrium-snake", "memrium-monitor", "memrium-archive", "memrium-icons", "memrium-convert",
 ]
 
@@ -19,8 +24,19 @@ chebrium = { path = "chebrium" }
 [patch."https://github.com/Supchik22/memrium"]
 memrium-de = { path = "memrium" }
 
+[patch."https://github.com/Supchik22/memrium-web"]
+memrium-web-core = { path = "memrium-web/core" }
+
+[patch."https://github.com/Supchik22/memrium-music"]
+music-core = { path = "memrium-music/core" }
+
+[patch."https://github.com/Supchik22/memrium-link"]
+link-core = { path = "memrium-link/core" }
+
 # memrium's copies of the CPU rasteriser of its PDF thumbnails (only their `rust-version` differs: 1.91)
 [patch.crates-io]
 vello_api = { path = "memrium/vendor/vello_api" }
 vello_common = { path = "memrium/vendor/vello_common" }
 vello_cpu = { path = "memrium/vendor/vello_cpu" }
+# Legramium's copy of grammers-client, as its own manifest asks (a patch only counts at the top of the workspace)
+grammers-client = { path = "memrium/vendor/grammers-client" }
