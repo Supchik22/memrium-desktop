@@ -3339,7 +3339,6 @@ name = "memrium-calc"
 version = "0.1.0"
 dependencies = [
  "chebrium",
- "memrium-de",
 ]
 
 [[package]]
@@ -3347,7 +3346,6 @@ name = "memrium-chess"
 version = "0.1.0"
 dependencies = [
  "chebrium",
- "memrium-de",
 ]
 
 [[package]]
@@ -3466,7 +3464,6 @@ name = "memrium-lightsout"
 version = "0.1.0"
 dependencies = [
  "chebrium",
- "memrium-de",
 ]
 
 [[package]]
@@ -3546,7 +3543,6 @@ version = "0.1.0"
 dependencies = [
  "chebrium",
  "image",
- "memrium-de",
 ]
 
 [[package]]
@@ -3576,7 +3572,6 @@ name = "memrium-snake"
 version = "0.1.0"
 dependencies = [
  "chebrium",
- "memrium-de",
 ]
 
 [[package]]
@@ -3587,7 +3582,6 @@ dependencies = [
  "chebrium",
  "image",
  "libc",
- "memrium-de",
  "serde",
  "smithay-client-toolkit",
  "toml 0.8.23",
@@ -3598,7 +3592,6 @@ name = "memrium-tictactoe"
 version = "0.1.0"
 dependencies = [
  "chebrium",
- "memrium-de",
 ]
 
 [[package]]
@@ -3618,7 +3611,6 @@ dependencies = [
  "adblock",
  "chebrium",
  "libc",
- "memrium-de",
  "memrium-web-core",
  "serde",
  "serde_json",
