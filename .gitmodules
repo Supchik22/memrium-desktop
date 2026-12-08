@@ -82,3 +82,6 @@
 [submodule "memrium-widgets"]
 	path = memrium-widgets
 	url = https://github.com/Supchik22/memrium-widgets
+[submodule "memrium-core"]
+	path = memrium-core
+	url = https://github.com/Supchik22/memrium-core

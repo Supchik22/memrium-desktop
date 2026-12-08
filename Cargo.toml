@@ -5,7 +5,7 @@
 [workspace]
 resolver = "2"
 members = [
-    "chebrium", "memrium", "memrium-secrets",
+    "chebrium", "memrium-core", "memrium", "memrium-secrets",
     "memrium-calc", "memrium-files", "memrium-view", "memrium-endorphin", "memrium-term", "memrium-paint",
     "memrium-snake", "memrium-monitor", "memrium-archive", "memrium-icons", "memrium-convert",
     "memrium-blink", "memrium-chess", "memrium-legramium", "memrium-lightsout", "memrium-maps", "memrium-notes",
@@ -20,6 +20,9 @@ default-members = [
 
 [patch."https://github.com/Supchik22/chebrium"]
 chebrium = { path = "chebrium" }
+
+[patch."https://github.com/Supchik22/memrium-core"]
+memrium-core = { path = "memrium-core" }
 
 [patch."https://github.com/Supchik22/memrium"]
 memrium-de = { path = "memrium" }
