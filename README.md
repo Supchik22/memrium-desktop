@@ -73,4 +73,4 @@ Every component builds on its own (`cargo run` in its repository fetches Chebriu
 workspace the `[patch]` section of `Cargo.toml` points those dependencies at the checkouts here, so a change in `chebrium/`
 is seen by every program at once. Commit inside the submodule, push it, then commit the new submodule revision here.
 
-License: MIT.
+License: [GPL 3.0 or later](LICENSE); the toolkit (`chebrium`) is under MPL 2.0.
