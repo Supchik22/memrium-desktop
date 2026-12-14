@@ -58,9 +58,6 @@
 [submodule "memrium-maps"]
 	path = memrium-maps
 	url = https://github.com/Supchik22/memrium-maps
-[submodule "memrium-notes"]
-	path = memrium-notes
-	url = https://github.com/Supchik22/memrium-notes
 [submodule "memrium-packages"]
 	path = memrium-packages
 	url = https://github.com/Supchik22/memrium-packages
@@ -85,3 +82,6 @@
 [submodule "memrium-core"]
 	path = memrium-core
 	url = https://github.com/Supchik22/memrium-core
+[submodule "memrium-myelin"]
+	path = memrium-myelin
+	url = https://github.com/Supchik22/memrium-myelin
