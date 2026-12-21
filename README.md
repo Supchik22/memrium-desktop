@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="icon-dark.png">
+    <img src="icon.png" width="128" height="128" alt="Memrium">
+  </picture>
+</p>
+
 # Memrium
 
 A configurable Wayland desktop with a GPU "jelly glass" renderer, its own UI toolkit and a set of programs.
