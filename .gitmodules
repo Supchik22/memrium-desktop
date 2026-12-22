@@ -31,9 +31,9 @@
 [submodule "memrium-archive"]
 	path = memrium-archive
 	url = https://github.com/Supchik22/memrium-archive
-[submodule "memrium-icons"]
-	path = memrium-icons
-	url = https://github.com/Supchik22/memrium-icons
+[submodule "sommerso"]
+	path = sommerso
+	url = https://github.com/Supchik22/sommerso
 [submodule "memrium-convert"]
 	path = memrium-convert
 	url = https://github.com/Supchik22/memrium-convert

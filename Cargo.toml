@@ -7,7 +7,7 @@ resolver = "2"
 members = [
     "chebrium", "memrium-core", "memrium", "memrium-secrets",
     "memrium-calc", "memrium-files", "memrium-view", "memrium-endorphin", "memrium-term", "memrium-paint",
-    "memrium-snake", "memrium-monitor", "memrium-archive", "memrium-icons", "memrium-convert",
+    "memrium-snake", "memrium-monitor", "memrium-archive", "sommerso", "memrium-convert",
     "memrium-blink", "memrium-chess", "memrium-legramium", "memrium-lightsout", "memrium-maps", "memrium-myelin",
     "memrium-packages", "memrium-phone", "memrium-tictactoe", "memrium-web", "memrium-web/core",
     "chebrium/markdown", "memrium-core/vision", "memrium-core/biformis", "memrium-core/biformis/macros", "memrium-core/quicklook",
@@ -20,7 +20,7 @@ exclude = ["memrium-plugins/ask-claude", "memrium-plugins/crypto", "memrium-plug
 default-members = [
     "memrium", "memrium-secrets",
     "memrium-calc", "memrium-files", "memrium-view", "memrium-endorphin", "memrium-term", "memrium-paint",
-    "memrium-snake", "memrium-monitor", "memrium-archive", "memrium-icons", "memrium-convert",
+    "memrium-snake", "memrium-monitor", "memrium-archive", "sommerso", "memrium-convert",
 ]
 
 [patch."https://github.com/Supchik22/chebrium"]
