@@ -10,6 +10,8 @@ members = [
     "memrium-snake", "memrium-monitor", "memrium-archive", "memrium-icons", "memrium-convert",
     "memrium-blink", "memrium-chess", "memrium-legramium", "memrium-lightsout", "memrium-maps", "memrium-myelin",
     "memrium-packages", "memrium-phone", "memrium-tictactoe", "memrium-web", "memrium-web/core",
+    "chebrium/markdown", "memrium-core/vision", "memrium-core/biformis", "memrium-core/biformis/macros", "memrium-core/quicklook",
+    "memrium-maps/mapview", "memrium-web/plumule",
     "memrium-link/core", "memrium-link/daemon", "memrium-music/core", "memrium-music/recorder", "memrium-widgets",
 ]
 default-members = [
@@ -20,15 +22,19 @@ default-members = [
 
 [patch."https://github.com/Supchik22/chebrium"]
 chebrium = { path = "chebrium" }
+memrium-markdown = { path = "chebrium/markdown" }
 
 [patch."https://github.com/Supchik22/memrium-core"]
 memrium-core = { path = "memrium-core" }
+memrium-vision = { path = "memrium-core/vision" }
+memrium-quicklook = { path = "memrium-core/quicklook" }
 
 [patch."https://github.com/Supchik22/memrium"]
 memrium-de = { path = "memrium" }
 
 [patch."https://github.com/Supchik22/memrium-web"]
 memrium-web-core = { path = "memrium-web/core" }
+plumule = { path = "memrium-web/plumule" }
 
 [patch."https://github.com/Supchik22/memrium-music"]
 music-core = { path = "memrium-music/core" }

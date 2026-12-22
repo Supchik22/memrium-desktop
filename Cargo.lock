@@ -495,6 +495,27 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06"
 
 [[package]]
+name = "biformis"
+version = "0.1.0"
+dependencies = [
+ "biformis-macros",
+ "bytemuck",
+ "image",
+ "pollster",
+ "wgpu",
+]
+
+[[package]]
+name = "biformis-macros"
+version = "0.1.0"
+dependencies = [
+ "naga",
+ "proc-macro2",
+ "quote",
+ "syn 2.0.119",
+]
+
+[[package]]
 name = "bindgen"
 version = "0.72.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -892,6 +913,7 @@ dependencies = [
  "jni 0.21.1",
  "libc",
  "log",
+ "memrium-markdown",
  "ndk",
  "pollster",
  "resvg",
@@ -1621,7 +1643,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 dependencies = [
  "libc",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -3361,6 +3383,7 @@ dependencies = [
 name = "memrium-core"
 version = "0.1.0"
 dependencies = [
+ "biformis",
  "bytemuck",
  "bzip2",
  "chebrium",
@@ -3378,7 +3401,6 @@ dependencies = [
  "sevenz-rust2",
  "tar",
  "toml 0.8.23",
- "ttf-parser",
  "wgpu",
  "xz2",
  "zbus",
@@ -3448,6 +3470,7 @@ dependencies = [
  "image",
  "libc",
  "memrium-core",
+ "memrium-quicklook",
  "serde_json",
 ]
 
@@ -3496,6 +3519,7 @@ dependencies = [
  "memrium-web-core",
  "qrcodegen",
  "serde",
+ "serde_json",
  "toml 0.8.23",
  "zbus",
 ]
@@ -3506,12 +3530,38 @@ version = "0.1.0"
 dependencies = [
  "bytemuck",
  "chebrium",
+ "flate2",
  "image",
+ "memrium-mapview",
+ "prost",
  "resvg",
  "serde",
  "serde_json",
  "toml 0.8.23",
  "wgpu",
+ "zbus",
+]
+
+[[package]]
+name = "memrium-mapview"
+version = "0.1.0"
+dependencies = [
+ "bytemuck",
+ "chebrium",
+ "flate2",
+ "image",
+ "prost",
+ "resvg",
+ "serde",
+ "serde_json",
+ "wgpu",
+]
+
+[[package]]
+name = "memrium-markdown"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
 ]
 
 [[package]]
@@ -3539,11 +3589,13 @@ dependencies = [
  "image",
  "libc",
  "memrium-core",
+ "memrium-markdown",
  "music-core",
  "serde",
  "serde_json",
  "toml 0.8.23",
  "zbus",
+ "zip",
 ]
 
 [[package]]
@@ -3578,6 +3630,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "memrium-quicklook"
+version = "0.1.0"
+dependencies = [
+ "chebrium",
+ "image",
+ "memrium-core",
+ "roxmltree",
+ "ttf-parser",
+ "zip",
+]
+
+[[package]]
 name = "memrium-secrets"
 version = "0.1.0"
 dependencies = [
@@ -3606,6 +3670,7 @@ dependencies = [
  "chebrium",
  "image",
  "libc",
+ "polling",
  "serde",
  "smithay-client-toolkit",
  "toml 0.8.23",
@@ -3632,7 +3697,6 @@ dependencies = [
 [[package]]
 name = "memrium-vision"
 version = "0.1.0"
-source = "git+https://github.com/Supchik22/memrium-core#10de36110cbdf36ba94b0d9cd87d518b4cd78a4b"
 dependencies = [
  "image",
  "libc",
@@ -3651,8 +3715,10 @@ dependencies = [
  "image",
  "libc",
  "memrium-core",
+ "memrium-quicklook",
  "memrium-vision",
  "memrium-web-core",
+ "plumule",
  "rqrr",
  "serde",
  "serde_json",
@@ -3674,6 +3740,9 @@ version = "0.1.0"
 dependencies = [
  "chebrium",
  "libc",
+ "plumule",
+ "serde",
+ "toml 0.8.23",
 ]
 
 [[package]]
@@ -4789,6 +4858,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b4596b6d070b27117e987119b4dac604f3c58cfb0b191112e24771b2faeac1a6"
 
 [[package]]
+name = "plumule"
+version = "0.1.0"
+dependencies = [
+ "chebrium",
+ "image",
+ "libc",
+]
+
+[[package]]
 name = "png"
 version = "0.17.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5430,7 +5508,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys 0.12.1",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -6136,7 +6214,7 @@ dependencies = [
  "getrandom 0.4.3",
  "once_cell",
  "rustix 1.1.5",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -7203,7 +7281,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.61.2",
+ "windows-sys 0.48.0",
 ]
 
 [[package]]
