@@ -85,3 +85,12 @@
 [submodule "memrium-myelin"]
 	path = memrium-myelin
 	url = https://github.com/Supchik22/memrium-myelin
+[submodule "memrium-diple"]
+	path = memrium-diple
+	url = https://github.com/Supchik22/memrium-diple
+[submodule "memrium-mixer"]
+	path = memrium-mixer
+	url = https://github.com/Supchik22/memrium-mixer
+[submodule "memrium-plugins"]
+	path = memrium-plugins
+	url = https://github.com/Supchik22/memrium-plugins

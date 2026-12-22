@@ -12,8 +12,11 @@ members = [
     "memrium-packages", "memrium-phone", "memrium-tictactoe", "memrium-web", "memrium-web/core",
     "chebrium/markdown", "memrium-core/vision", "memrium-core/biformis", "memrium-core/biformis/macros", "memrium-core/quicklook",
     "memrium-maps/mapview", "memrium-web/plumule",
+    "memrium-diple", "memrium-mixer", "memrium-plugins/host",
     "memrium-link/core", "memrium-link/daemon", "memrium-music/core", "memrium-music/recorder", "memrium-widgets",
 ]
+# (each extension is built on its own, for WebAssembly)
+exclude = ["memrium-plugins/ask-claude", "memrium-plugins/crypto", "memrium-plugins/emoji", "memrium-plugins/icalook", "memrium-plugins/rozbir"]
 default-members = [
     "memrium", "memrium-secrets",
     "memrium-calc", "memrium-files", "memrium-view", "memrium-endorphin", "memrium-term", "memrium-paint",

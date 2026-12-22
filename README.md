@@ -22,6 +22,7 @@ submodule, and one Cargo workspace builds them together.
 | [memrium-blink](https://github.com/Supchik22/memrium-blink), [-web](https://github.com/Supchik22/memrium-web), [-maps](https://github.com/Supchik22/memrium-maps), [-myelin](https://github.com/Supchik22/memrium-myelin) | camera with effects, browser (WPE WebKit), maps with 3D buildings, Markdown notes (Myelin) |
 | [memrium-packages](https://github.com/Supchik22/memrium-packages), [-legramium](https://github.com/Supchik22/memrium-legramium), [-phone](https://github.com/Supchik22/memrium-phone), [-widgets](https://github.com/Supchik22/memrium-widgets) | software (Nix, Flatpak), Telegram client, the paired phone on the desktop, desktop widgets |
 | [memrium-link](https://github.com/Supchik22/memrium-link), [-music](https://github.com/Supchik22/memrium-music), [memrium-mobile](https://github.com/Supchik22/memrium-mobile) | phone and computer together (protocol and daemon), listening history, the Android launcher (not a submodule: built for the phone) |
+| [memrium-diple](https://github.com/Supchik22/memrium-diple), [-mixer](https://github.com/Supchik22/memrium-mixer), [-plugins](https://github.com/Supchik22/memrium-plugins) | text editor, sound mixer and patch board (PipeWire), extensions in a WebAssembly sandbox |
 | [memrium-chess](https://github.com/Supchik22/memrium-chess), [-lightsout](https://github.com/Supchik22/memrium-lightsout), [-tictactoe](https://github.com/Supchik22/memrium-tictactoe) | games |
 
 "Memrium" is a provisional name.
